@@ -1,0 +1,116 @@
+body {
+    font-family: Arial;
+    background-color: #fff9f0;
+    margin: 0;
+    padding: 0;
+}
+
+.title {
+    text-align: center;
+    font-size: 40px;
+    color: #a62c2b;
+    margin-top: 20px;
+}
+
+.tagline {
+    text-align: center;
+    font-size: 18px;
+    color: #444;
+}
+
+.hero-img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-bottom: 5px solid #a62c2b;
+}
+
+/* NAVIGATION */
+.navbar {
+    list-style-type: none;
+    background-color: #a62c2b;
+    padding: 10px;
+    text-align: center;
+}
+
+.navbar li {
+    display: inline;
+    margin: 0 20px;
+}
+
+.navbar a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* MENU CARDS */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 30px;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #a62c2b;
+}
+
+/* UIVERSE.IO STYLE BUTTON */
+.uiverse-btn {
+    padding: 10px 20px;
+    background-color: #a62c2b;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* RESERVATION FORM */
+.reservation-form {
+    width: 50%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #a62c2b;
+}
+
+.reservation-form label {
+    display: block;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* REVIEWS */
+.review-box {
+    width: 60%;
+    margin: 20px auto;
+    padding: 15px;
+    background: white;
+    border-left: 5px solid #a62c2b;
+}
+
+.review-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    vertical-align: middle;
+    margin-right: 10px;
+}
